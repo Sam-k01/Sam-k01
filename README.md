@@ -1,4 +1,4 @@
-<h1 align="center">Hey there 👋</h1>
+<h1 align="center">👋</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Building+things+for+the+web;Game+dev+%7C+Web+dev+%7C+Security;Always+learning+something+new" alt="Typing SVG" />
 </p>
